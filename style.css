@@ -1,0 +1,55 @@
+* {
+ margin: 0px;   
+ padding: 0px;
+ box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e1e2e, #12121c);
+    display: flex; /*serve para alinhar os itens*/
+    justify-content: center;
+    align-items: flex-start; /*alinha os itens no topo*/
+    min-height: 100vh; /*altura total da tela*/
+    color: aliceblue;
+    margin-top: 100px;
+}
+
+/* Container principal */
+.container_principal {
+    background-color: #3a1d57;
+    border: 3px solid #FFD025;
+    border-radius: 12px;
+    padding: 25px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 25px rgba(90, 70, 255, 0.2);
+    animation: fadeIn 2s ease; /* Animação de fade-in */
+}
+
+h1 {
+    font-family: "Jersey 10", sans-serif;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 550;
+    color: #FFD025;
+}
+
+.tentar {
+    color: blueviolet;
+    padding: 0.1rem 2rem;
+    border-radius: 0.5rem;
+    border-bottom: 2px solid blueviolet;
+    border-right: 2px solid blueviolet;
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    transition-duration: 1s;
+}
+
+.tentar:hover {
+    border-top: 2px solid blueviolet;
+    border-left: 2px solid blueviolet;
+    border-bottom: 2px solid rgb(238, 103, 238);
+    border-right: 2px solid rgb(238, 103, 238);
+    box-shadow: rgba(240,46,170,0.4) 4px 4px , rgba(240,46,170, 0.3) 8px 8px , rgba(240,46,170, 0.4) 12px 12px;
+}
